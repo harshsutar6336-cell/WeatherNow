@@ -1,0 +1,6 @@
+{
+  "name": "WeatherNow",
+  "description": "A premium, glassmorphic Weather application with real-time conditions, interactive animations, hourly/daily forecasts, favorite cities, and dynamic background transitions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
